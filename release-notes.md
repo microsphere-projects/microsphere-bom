@@ -523,4 +523,22 @@ be5d730 chore: merge release into main [skip ci]
 - Bump `io.github.microsphere-projects:microsphere-build` to 1.0.3
 - Bump `actions/setup-java` from 6.1.0 to 6.3.0
 
-**Full Changelog**: https://github.com/microsphere-projects/microsphere-bom/compare/0.3.17...0.3.18
+**Full Changelog**: https://github.com/microsphere-projects/microsphere-bom/compare/0.3.17...0.3.18## v0.3.19
+
+# Release Notes — v0.3.19
+
+## Dependency Updates
+- Bump `codecov/codecov-action` from 7.1.1 to 7.2.0
+- Bump `io.github.microsphere-projects:microsphere-build` from 1.1.0 to 1.1.1
+- Bump `org.apache.maven.wrapper:maven-wrapper` to 3.4.0
+- Bump `com.h2database:h2` from 2.5.252 to 2.6.260
+- Bump `logback.version` from 1.6.8 to 1.6.10
+- Bump `org.xerial:sqlite-jdbc` from 3.54.1.0 to 3.55.0.0
+- Bump `tomcat.version` from 11.0.29 to 11.0.30
+- Bump `org.mockito:mockito-bom` from 5.24.0 to 5.25.0
+
+## Other Changes
+- Refined `ExampleService` property access
+- Updated `.gitignore`
+
+**Full Changelog**: https://github.com/microsphere-projects/microsphere-bom/compare/0.3.18...0.3.19
